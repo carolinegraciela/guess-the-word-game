@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link
+      rel = "stylesheet"
+      href="style.css"  
+    />
+    <title>Guess The Word Game | devChallenges.io</title>
+  </head>
+  
+  <body>
+
+
+    <div class="container">
+      <h2>Word Scramble</h2>
+      <div class="container-word" id="word-container"> ... </div>
+      <div class="try-mistake">
+        <div class="try"> Tries (<span class="try-amount">0</span>/5): 
+          <div class="try-circle" data-index="0"></div> 
+          <div class="try-circle" data-index="1"></div> 
+          <div class="try-circle" data-index="2"></div> 
+          <div class="try-circle" data-index="3"></div> 
+          <div class="try-circle" data-index="4"></div> 
+        </div>
+        <div class="mistake">Mistakes: <span class="mistake-answer"></span> </div>
+      </div>          
+      <div class="container-answer" id="answer-container">
+        <div class="box"></div>          
+      </div>
+      <div class="container-button">
+        <button class="btn-random" id="randomButton">Random</button>
+        <button class="btn-reset" id="resetButton">Reset</button>
+      </div>
+    </div>
+      
+    <div class="author-info">
+      Coded by <a href="https://www.linkedin.com/in/caroline-graciela-harmanto-3b2baa329/">Caroline Graciela Harmanto</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+      >devChallenges.io</a
+      >.
+    </div>
+  
+    
+    <script src="script.js"></script>
+  </body>
+</html>
